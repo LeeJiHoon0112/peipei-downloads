@@ -5,9 +5,9 @@
     "message": "Đã có bản cập nhật mới (1.0.2). Bấm 'Tải bản mới' để cài đè — giữ nguyên license & dữ liệu của bạn."
   },
   "peipei-reup": {
-    "latest_version": "1.5.111",
+    "latest_version": "1.5.112",
     "download_url": "https://github.com/LeeJiHoon0112/peipei-downloads/releases/download/v1.0/PeiPeiReup_Setup.exe",
-    "message": "🔞 NHÃN CẢNH BÁO GÓC VIDEO: thẻ 'Hình & chữ trên video' có thêm ô 'Chèn nhãn cảnh báo người xem' — đè một nhãn nhỏ cố định ở góc video, ví dụ 'Phim Giả Tưởng AI / Không Làm Theo'. Hai dòng chữ điền sẵn, sửa hoặc xoá tuỳ ý; ô chữ to bên trái để trống, muốn thêm (ví dụ T18) thì gõ vào. Chọn được góc đặt nhãn, cỡ nhãn và số giây hiện ở đầu video (để 0 = hiện suốt video). Không tốn credit. Mặc định TẮT — không bật thì video ra y như cũ.",
+    "message": "🎬 CHÈN ẢNH, VIDEO VÀO GIỮA ĐÚNG GIÂY BẠN MUỐN: trước đây chèn giữa hay lệch vài giây, có video bị lặp lại một đoạn phim, lệch màu hoặc dài ra bất thường — nay đã sửa. Ô 'Mốc chèn giữa' gõ được phút:giây, ví dụ 1:30, và hiện lại bằng chữ để bạn kiểm tra. Nhận thêm ảnh .jfif và .gif. Phim dài thì chèn giữa lâu hơn một chút vì tiếng được ghép lại cho liền mạch. 📥 TẢI VIDEO HÀNG LOẠT: cập nhật lên bản mới nhất. Không tốn thêm credit.",
     "chu_chay": [
       "🎉 Chúc cả nhà tháng 12 thật vui vẻ, nhiều sức khoẻ và làm video thật bùng nổ! Cảm ơn mọi người đã luôn đồng hành cùng PeiPei ❤️",
       "🚀 MỚI 1.5.111: Thêm nhãn cảnh báo góc video (vd 'Phim Giả Tưởng AI / Không Làm Theo') — bật ở thẻ Hình & chữ trên video. Cập nhật ngay nhé!",
